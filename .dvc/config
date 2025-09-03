@@ -1,0 +1,5 @@
+[core]
+    remote = myremote
+    autostage = true
+['remote "myremote"']
+    url = gdrive://15oS-PuHcv9DMhrd8r0ChkSSw12qosLJF
